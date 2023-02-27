@@ -1,1 +1,1 @@
-analisis y formulasion 
+Análisis de limitación de la situación problema
