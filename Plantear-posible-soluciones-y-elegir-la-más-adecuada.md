@@ -1,0 +1,1 @@
+Plantear posible soluciones y elegir la más adecuada.
