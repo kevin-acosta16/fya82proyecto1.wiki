@@ -6,6 +6,6 @@
 
 .que pueda volar bien 
 
-.
+.una estructura solida
 
   
