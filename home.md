@@ -3,13 +3,13 @@
 
 **Por:**
 
-1.kevin Acosta O. coordinador 
+1.kevin Acosta O. **Coordinador** 
 
 2.miguel 
 
 3.leonardo 
 
-**Profesor:** juan perez perez 
+**Profesor:** juan Perez Perez 
 
 **IE Fe y Alegría Aures**
 
