@@ -1,9 +1,14 @@
-**proyecto pedagógico de aula**
+# **proyecto pedagógico de aula**
 
-**por:**
-1.kevin Acosta 
+**Por:**
+
+1.kevin Acosta O.
+
 2.miguel 
+
 3.leonardo 
+
+**Profesor:** juan perez perez 
 
 **IE Fe y Alegría Aures**
 
