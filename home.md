@@ -7,7 +7,7 @@
 
 2.miguel 
 
-3.leonardo 
+3.Leonardo Gutierrez.**Investigador**
 
 **Profesor:** juan Perez Perez 
 
