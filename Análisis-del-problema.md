@@ -1,0 +1,1 @@
+El problema sería la aéreo dinámica del avión el peso y la estabilidad del avión a la hora de impulsarlo con ligas   
