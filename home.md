@@ -3,7 +3,7 @@
 
 **Por:**
 
-1.kevin Acosta O. **Coordinador** 
+1.kevin Acosta O.**Coordinador** 
 
 2.miguel 
 
