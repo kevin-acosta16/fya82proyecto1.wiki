@@ -1,3 +1,4 @@
+![Logo](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/Nirvana.jfif)
 # **proyecto pedagógico de aula**
 ## **Avión impulsado por ligas**
 
