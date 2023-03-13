@@ -5,7 +5,7 @@
 
 1.kevin Acosta.**Coordinador** 
 
-2.miguel 
+2.miguel **intrumentista**
 
 3.Leonardo Gutierrez.**Investigador**
 
