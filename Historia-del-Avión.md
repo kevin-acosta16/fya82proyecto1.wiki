@@ -12,13 +12,16 @@ Los siguientes en lases podemos apreciar los modelos de los primeros aviones:
 
 [[2]](https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photo/12602951/image/6eebc303b5f244017a36850efa605fcb) imagen 2
 
-[[[3]]](https://i1.wp.com/www.alpoma.net/tecob/wp-content/uploads/2016/11/Airacuda.jpg?w=620)(https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photo/13428404/image/13322c38feb693dcbdbdaa610f9eb183) imagen 3 
+[[3]](https://i1.wp.com/www.alpoma.net/tecob/wp-content/uploads/2016/11/Airacuda.jpg?w=620) imagen 3 
 
 .Modelos de guerra:
-[[1]](http://4.bp.blogspot.com/-yoLbF1tlkJ4/ULEltCth4AI/AAAAAAAAAB8/-txY5h3nVlE/s1600/bearcat.jpg)
 
-[[2]](https://www.avionesdeguerra.info/wp-content/uploads/2020/09/Boeing-P-26-Peashooter.jpg)
-(https://i1.wp.com/www.alpoma.net/tecob/wp-content/uploads/2016/11/Airacuda.jpg?w=620)
+[[1]](http://4.bp.blogspot.com/-yoLbF1tlkJ4/ULEltCth4AI/AAAAAAAAAB8/-txY5h3nVlE/s1600/bearcat.jpg) imagen 1
+
+[[2]](https://www.avionesdeguerra.info/wp-content/uploads/2020/09/Boeing-P-26-Peashooter.jpg) imagen 2
+
+[[3]](https://i1.wp.com/www.alpoma.net/tecob/wp-content/uploads/2016/11/Airacuda.jpg?w=620) imagen 3
+
 Los siguientes en lases podemos apreciar los modelos de los modernos aviones:
 
 .Modelos de guerra:
