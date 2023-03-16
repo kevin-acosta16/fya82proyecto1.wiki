@@ -12,8 +12,26 @@ Los siguientes en lases podemos apreciar los modelos de los primeros aviones:
 
 [[2]](https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photo/12602951/image/6eebc303b5f244017a36850efa605fcb) imagen 2
 
-[[3]](https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photo/13428404/image/13322c38feb693dcbdbdaa610f9eb183) imagen 3 
+[[[3]]](https://i1.wp.com/www.alpoma.net/tecob/wp-content/uploads/2016/11/Airacuda.jpg?w=620)(https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photo/13428404/image/13322c38feb693dcbdbdaa610f9eb183) imagen 3 
 
+.Modelos de guerra:
+[[1]](http://4.bp.blogspot.com/-yoLbF1tlkJ4/ULEltCth4AI/AAAAAAAAAB8/-txY5h3nVlE/s1600/bearcat.jpg)
+
+[[2]](https://www.avionesdeguerra.info/wp-content/uploads/2020/09/Boeing-P-26-Peashooter.jpg)
+(https://i1.wp.com/www.alpoma.net/tecob/wp-content/uploads/2016/11/Airacuda.jpg?w=620)
+Los siguientes en lases podemos apreciar los modelos de los modernos aviones:
+
+.Modelos de guerra:
+
+[[1]](http://n.sinaimg.cn/mil/crawl/20170112/b9uM-fxzkssy2166586.jpg) imagen 1
+
+[[2]](http://www.iairforce.com/sites/webfiles/aircraft/Mig-29/Mig-29-Cutaway-001g.jpg) imagen 2
+
+.Modelos de aviones de transporte:
+
+[[1]](https://pxb.cdn.0221.com.ar/0221/072019/1562602559133.jpeg) imagen 1
+
+[[2]](https://sky4buy.com/img/1972-Cessna-182-Skylane-Low-Time-Sharp-322472003640/0.jpg) imagen 2 
 ## **.Ciencias Tecnológicas de los Aviones:**
 
 La tecnología aeronáutica se enfoca en el diseño y fabricación de aeronaves más eficientes. Para lograr esto, se están realizando investigaciones en todo el mundo. Por ejemplo, la iniciativa Clean Sky 2 de la Unión Europea está trabajando en la creación de aeronaves más ecológicas y eficientes. Además, SESAR está desarrollando el control del tráfico aéreo del futuro con vehículos tripulados y no tripulados integrados en el mismo espacio aéreoEn cuanto a las tecnologías utilizadas en Los aviones, el GPS es una herramienta común para posicionar los aviones[[1]](https://www.xataka.com/otros/siguiendo-la-pista-a-un-avion-que-tecnologias-se-usan-y-que-problemas-hay).
