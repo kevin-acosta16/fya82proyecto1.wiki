@@ -1,4 +1,4 @@
-**soluciones del problema sería: **
+**soluciones del problema sería:**
 
 .tener un peso balanceado en el avión
 
