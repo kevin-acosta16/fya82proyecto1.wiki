@@ -22,6 +22,14 @@ Los siguientes en lases podemos apreciar los modelos de los primeros aviones:
 
 [[3]](https://i1.wp.com/www.alpoma.net/tecob/wp-content/uploads/2016/11/Airacuda.jpg?w=620) imagen 3
 
+.Modelos de aviones de transporte:
+
+[[1]](https://i.pinimg.com/736x/fc/b8/9f/fcb89f1d8aa7b9d39709907e2422b94c.jpg)
+
+[[2]](https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photos/10508102/EL_AVION.jpg?1504656662)
+
+[[3]](https://1.bp.blogspot.com/-Yad6xxkk8Fc/UpSR3WY597I/AAAAAAAAIyY/ptp-TWS97GE/s1600/abe44.tif)
+
 Los siguientes en lases podemos apreciar los modelos de los modernos aviones:
 
 .Modelos de guerra:
