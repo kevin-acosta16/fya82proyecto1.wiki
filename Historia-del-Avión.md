@@ -24,11 +24,11 @@ Los siguientes en lases podemos apreciar los modelos de los primeros aviones:
 
 .Modelos de aviones de transporte:
 
-[[1]](https://i.pinimg.com/736x/fc/b8/9f/fcb89f1d8aa7b9d39709907e2422b94c.jpg)
+[[1]](https://i.pinimg.com/736x/fc/b8/9f/fcb89f1d8aa7b9d39709907e2422b94c.jpg) imagen 1
 
-[[2]](https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photos/10508102/EL_AVION.jpg?1504656662)
+[[2]](https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photos/10508102/EL_AVION.jpg?1504656662) imagen 2
 
-[[3]](https://1.bp.blogspot.com/-Yad6xxkk8Fc/UpSR3WY597I/AAAAAAAAIyY/ptp-TWS97GE/s1600/abe44.tif)
+[[3]](https://1.bp.blogspot.com/-Yad6xxkk8Fc/UpSR3WY597I/AAAAAAAAIyY/ptp-TWS97GE/s1600/abe44.tif) imagen 3
 
 Los siguientes en lases podemos apreciar los modelos de los modernos aviones:
 
