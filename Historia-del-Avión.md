@@ -1,4 +1,4 @@
-# **.Historia del avión:** 
+# **.resumen de la historia:** 
 
 El sueño de volar se remonta a la prehistoria, y muchas leyendas y mitos de la antigüedad cuentan historias de vuelos[[2]](https://es.wikipedia.org/wiki/Avi%C3%B3n). En el siglo XV, **Leonardo da Vinci** diseñó un avión[[1]](https://concepto.de/avion/). Durante los tiempos premodernos, hubo varios inventores que soñaron o diseñaron máquinas capaces de volar, pero ninguna se construyó con éxito.
 
@@ -7,14 +7,14 @@ El primer avión propiamente dicho fue creado por **Clément Ader** en **1890**.
 **Los hermanos Wright** realizaron el primer vuelo sostenido y controlado a bordo de un aerodino impulsado por un motor durante 12 segundos y recorrieron unos **36,5 metros** en **Kitty Hawk el 17 de diciembre de 1903**[[4]](https://curiosfera-historia.com/historia-de-la-aviacion/). Desde entonces, ha habido muchos prototipos de aviones que se han construido para cumplir uno de los mayores anhelos del hombre: volar. La evolución del avión a lo largo de la historia ha sido realmente sorprendente[[3]](https://okdiario.com/historia/evolucion-del-avion-lo-largo-historia-9557534).
 En resumen, el sueño del hombre por volar se remonta a tiempos prehistóricos. A lo largo del tiempo hubo varios inventores que soñaron o diseñaron máquinas capaces de volar. El primer avión propiamente dicho fue creado por **Clément Ader en 1890**. Los hermanos Wright realizaron el primer vuelo sostenido y controlado a bordo de un aerodino impulsado por un motor durante 12 segundos y recorrieron unos 36,5 metros en Kitty Hawk el 17 de diciembre de 1903. Desde entonces ha habido muchos prototipos e innovaciones que han llevado al desarrollo actual del avión.
 
-Los siguientes en lases podemos apreciar los modelos de los primeros aviones:  
+**Los siguientes en lases podemos apreciar los modelos de los primeros aviones:**  
 [[1]](https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photos/10242351/el_primer_avion.jpe) imagen 1
 
 [[2]](https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photo/12602951/image/6eebc303b5f244017a36850efa605fcb) imagen 2
 
 [[3]](https://i1.wp.com/www.alpoma.net/tecob/wp-content/uploads/2016/11/Airacuda.jpg?w=620) imagen 3 
 
-.Modelos de guerra:
+**.Modelos de guerra:**
 
 [[1]](http://4.bp.blogspot.com/-yoLbF1tlkJ4/ULEltCth4AI/AAAAAAAAAB8/-txY5h3nVlE/s1600/bearcat.jpg) imagen 1
 
@@ -22,7 +22,7 @@ Los siguientes en lases podemos apreciar los modelos de los primeros aviones:
 
 [[3]](https://i1.wp.com/www.alpoma.net/tecob/wp-content/uploads/2016/11/Airacuda.jpg?w=620) imagen 3
 
-.Modelos de aviones de transporte:
+**.Modelos de aviones de transporte:**
 
 [[1]](https://i.pinimg.com/736x/fc/b8/9f/fcb89f1d8aa7b9d39709907e2422b94c.jpg) imagen 1
 
@@ -32,13 +32,13 @@ Los siguientes en lases podemos apreciar los modelos de los primeros aviones:
 
 Los siguientes en lases podemos apreciar los modelos de los modernos aviones:
 
-.Modelos de guerra:
+**.Modelos de guerra:**
 
 [[1]](http://n.sinaimg.cn/mil/crawl/20170112/b9uM-fxzkssy2166586.jpg) imagen 1
 
 [[2]](http://www.iairforce.com/sites/webfiles/aircraft/Mig-29/Mig-29-Cutaway-001g.jpg) imagen 2
 
-.Modelos de aviones de transporte:
+**.Modelos de aviones de transporte:**
 
 [[1]](https://pxb.cdn.0221.com.ar/0221/072019/1562602559133.jpeg) imagen 1
 
