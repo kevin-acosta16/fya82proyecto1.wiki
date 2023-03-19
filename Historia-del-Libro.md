@@ -20,6 +20,6 @@ Hoy en día, los libros impresos conviven con sus "nietos digitales" y siguen fa
 
 5.Durante la **Revolución Industrial**, se desarrollaron nuevas tecnologías para la producción de libros. La producción se volvió más rápida y eficiente, y se produjeron libros en grandes cantidades.
 
-Con la llegada del **siglo XX**, la tecnología de la información y la comunicación ha cambiado la forma en que se producen, distribuyen y consumen los libros. La llegada de los **libros digitales** y la tecnología de lectura electrónica ha revolucionado la industria del libro.
+6.Con la llegada del **siglo XX**, la tecnología de la información y la comunicación ha cambiado la forma en que se producen, distribuyen y consumen los libros. La llegada de los **libros digitales** y la tecnología de lectura electrónica ha revolucionado la industria del libro.
 
 En conclusión, la historia del libro es larga y fascinante, y ha experimentado una gran evolución a lo largo de los siglos. Desde los **primeros documentos escritos en tablillas de arcilla hasta los modernos libros digitales**, el libro ha sido un objeto de valor incalculable para la humanidad.
