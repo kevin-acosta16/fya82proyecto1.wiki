@@ -23,3 +23,9 @@ Hoy en día, los libros impresos conviven con sus "nietos digitales" y siguen fa
 6.Con la llegada del **siglo XX**, la tecnología de la información y la comunicación ha cambiado la forma en que se producen, distribuyen y consumen los libros. La llegada de los **libros digitales** y la tecnología de lectura electrónica ha revolucionado la industria del libro.
 
 En conclusión, la historia del libro es larga y fascinante, y ha experimentado una gran evolución a lo largo de los siglos. Desde los **primeros documentos escritos en tablillas de arcilla hasta los modernos libros digitales**, el libro ha sido un objeto de valor incalculable para la humanidad.
+
+**El libro más antiguo del mundo:**
+
+![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/libro%20mas%20aniguo%20del%20mundo.jpg)
+
+**El libro moderno:**
