@@ -30,3 +30,4 @@ En conclusión, la historia del libro es larga y fascinante, y ha experimentado 
 
 **El libro moderno:**
 
+![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/libro%20digital%20M..jpeg)
