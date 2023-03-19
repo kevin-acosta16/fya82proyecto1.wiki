@@ -1,4 +1,4 @@
-# **.resumen de la historia:** 
+# **.Resumen de la historia:** 
 
 El sueño de volar se remonta a la prehistoria, y muchas leyendas y mitos de la antigüedad cuentan historias de vuelos[[2]](https://es.wikipedia.org/wiki/Avi%C3%B3n). En el siglo XV, **Leonardo da Vinci** diseñó un avión[[1]](https://concepto.de/avion/). Durante los tiempos premodernos, hubo varios inventores que soñaron o diseñaron máquinas capaces de volar, pero ninguna se construyó con éxito.
 
@@ -30,7 +30,7 @@ En resumen, el sueño del hombre por volar se remonta a tiempos prehistóricos. 
 
 [[3]](https://1.bp.blogspot.com/-Yad6xxkk8Fc/UpSR3WY597I/AAAAAAAAIyY/ptp-TWS97GE/s1600/abe44.tif) imagen 3
 
-Los siguientes en lases podemos apreciar los modelos de los modernos aviones:
+**Los siguientes en lases podemos apreciar los modelos de los modernos aviones:**
 
 **.Modelos de guerra:**
 
