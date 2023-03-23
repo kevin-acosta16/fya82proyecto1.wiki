@@ -7,3 +7,4 @@ Escriba su proyecto o problema
 
 .La estructura del avión que sea fuerte pero también lo más liviana posible para que el avión sea velos es decir:El fuselaje
 El fuselaje no es más que el cuerpo principal del avión y su función es soportar cada uno de los componentes que se encuentran en su interior, incluyendo también la tripulación, los pasajeros y la carga.
+![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/Fuselaje.jpg)
