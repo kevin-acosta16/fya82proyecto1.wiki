@@ -29,7 +29,7 @@ En resumen, el sueño del hombre por volar se remonta a tiempos prehistóricos. 
 
 [[3]](https://1.bp.blogspot.com/-Yad6xxkk8Fc/UpSR3WY597I/AAAAAAAAIyY/ptp-TWS97GE/s1600/abe44.tif) imagen 3
 
-**Los siguientes en lases podemos apreciar los modelos de los modernos aviones:**
+**Los siguientes en lases podemos apreciar los modelos de los aviones modernos:**
 
 **.Modelos de guerra:**
 
