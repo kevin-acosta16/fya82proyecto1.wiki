@@ -12,7 +12,6 @@ En resumen, el sueño del hombre por volar se remonta a tiempos prehistóricos. 
 
 [[2]](https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photo/12602951/image/6eebc303b5f244017a36850efa605fcb) imagen 2
 
-[[3]](https://i1.wp.com/www.alpoma.net/tecob/wp-content/uploads/2016/11/Airacuda.jpg?w=620) imagen 3 
 
 **.Modelos de guerra:**
 
