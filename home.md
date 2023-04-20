@@ -1,5 +1,6 @@
 # **Proyecto pedagógico de aula**
 ![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/cue1m2im.png)
+* Nuestro proyecto seria 
 ## **Avión impulsado por ligas**
 
 **Por:**
