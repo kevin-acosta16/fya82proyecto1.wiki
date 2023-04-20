@@ -1,11 +1,7 @@
-**Titulo del libro: Colombia X**                                                                                                                 
+**Título del libro: Colombia X**                                                                                                                 
 Estudiante: Kevin Alejandro Acosta O.
 
-
-
-
-
-Titulo del libro:
+**Título del libro:**
 Estudiante: miguel 
 
 
