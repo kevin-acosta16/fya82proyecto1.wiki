@@ -1,20 +1,20 @@
 # **Proyecto pedagógico de aula**
 ![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/cue1m2im.png)
-* Nuestro proyecto seria 
+* Nuestro proyecto seria crear o elaborar un avión impulsado por ligas que pueda viajar tanto como largas y cortas distancia y que sea un objeto para pasar el tiempo y también como  entretenimiento.     
 ## **Avión impulsado por ligas**
 
 **Por:**
 
-1.kevin Acosta.**Coordinador** 
+* kevin Acosta.**Coordinador** 
 
-2.Miguel Arbelaez.**Instrumentista**
+* Miguel Arbelaez.**Instrumentista**
 
-3.Leonardo Gutierrez.**Investigador**
+*Leonardo Gutierrez.**Investigador**
 
-**Profesor:** Juan Perez Perez 
+* **Profesor:** Juan Perez Perez 
 
-**IE Fe y Alegría Aures**
+* **IE Fe y Alegría Aures**
 
-**Materia:** Tecnología e Informática
+* **Materia:** Tecnología e Informática
 
-**Grado:** 8-2
+* **Grado:** 8-2
