@@ -10,7 +10,7 @@
 
 * Miguel Arbelaez.**Instrumentista**
 
-*Leonardo Gutierrez.**Investigador**
+* Leonardo Gutierrez.**Investigador**
 
 * **Profesor:** Juan Perez Perez 
 
