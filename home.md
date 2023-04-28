@@ -1,5 +1,5 @@
+![image](https://user-images.githubusercontent.com/126508771/235038229-5d6a2eca-e68c-435f-861c-4b0331ccc769.png)
 
-![image](https://user-images.githubusercontent.com/126508771/234952388-5ea066ed-a6b7-4843-b506-d19d4f4d04aa.png)
  # **Proyecto pedagógico de aula**
 ![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/avi.png)
 
