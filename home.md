@@ -8,7 +8,7 @@
 
 **Por:**
 
-* kevin Acosta.**Coordinador** 
+* Kevin Acosta.**Coordinador** 
 
 * Miguel Arbelaez.**Instrumentista**
 
