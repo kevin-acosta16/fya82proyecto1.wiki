@@ -20,14 +20,14 @@ El fuselaje no es más que el cuerpo principal del avión y su función es sopor
 
 Aunque los aviones son uno de los medios de transporte más seguros del mundo, como cualquier otra forma de transporte, también tienen sus riesgos y peligros. Algunos de los peligros que pueden afectar a los aviones incluyen:
 
-Fallas mecánicas: Los aviones son máquinas complejas que requieren un mantenimiento riguroso y constante. Si alguna de las partes mecánicas falla, como el motor, los sistemas de control de vuelo o los sistemas de navegación, puede poner en peligro la seguridad del vuelo.
+**Fallas mecánicas:** Los aviones son máquinas complejas que requieren un mantenimiento riguroso y constante. Si alguna de las partes mecánicas falla, como el motor, los sistemas de control de vuelo o los sistemas de navegación, puede poner en peligro la seguridad del vuelo.
 
-Condiciones meteorológicas adversas: Las tormentas, la niebla, la lluvia, el viento fuerte y otras condiciones meteorológicas adversas pueden afectar la capacidad de un avión para volar con seguridad.
+**Condiciones meteorológicas adversas:** Las tormentas, la niebla, la lluvia, el viento fuerte y otras condiciones meteorológicas adversas pueden afectar la capacidad de un avión para volar con seguridad.
 
-Problemas de combustible: Si un avión no tiene suficiente combustible para completar un vuelo, puede quedarse sin energía en el aire y tener que aterrizar en una ubicación no deseada, lo que puede ser peligroso.
+**Problemas de combustible:** Si un avión no tiene suficiente combustible para completar un vuelo, puede quedarse sin energía en el aire y tener que aterrizar en una ubicación no deseada, lo que puede ser peligroso.
 
-Errores humanos: Los errores humanos son la principal causa de accidentes de avión. Los errores pueden ser cometidos por el piloto, el personal de mantenimiento, el personal de tierra o cualquier otra persona involucrada en el proceso de vuelo.
+**Errores humanos:** Los errores humanos son la principal causa de accidentes de avión. Los errores pueden ser cometidos por el piloto, el personal de mantenimiento, el personal de tierra o cualquier otra persona involucrada en el proceso de vuelo.
 
-Amenazas externas: Las amenazas externas como los ataques terroristas, los disparos con armas de fuego y los drones no autorizados pueden poner en peligro la seguridad de los aviones.
+**Amenazas externas:** Las amenazas externas como los ataques terroristas, los disparos con armas de fuego y los drones no autorizados pueden poner en peligro la seguridad de los aviones.
 
 Es importante tener en cuenta que los aviones modernos están diseñados para ser altamente seguros, y los pilotos y la tripulación están altamente capacitados para manejar situaciones de emergencia. Además, las regulaciones y los estándares de seguridad en la aviación son muy rigurosos. Sin embargo, siempre existe un riesgo potencial en cualquier actividad humana, y la aviación no es una excepción.
