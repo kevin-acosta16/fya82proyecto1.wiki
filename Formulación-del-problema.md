@@ -15,3 +15,19 @@ El fuselaje no es más que el cuerpo principal del avión y su función es sopor
 
 * **La velocidad que tiene que alcanzar el avión**: tiene que ser sostenida es decir junto con la aerodinámica, la velocidad es uno de los elementos más importantes que permiten que se pueda producir una maravilla tecnológica como es la aviación Cristóbal Colón partió desde el Puerto de Palos el 2 de agosto, y tocó tierra el 12 de octubre del año 1492. Es decir, que la Pinta, La Niña y la Santa María cruzaron el Océano Atlántico en nada más y nada menos que 2 meses y 10 días. Y todo eso además enfrentándose a inclemencias de toda índole, además de tener que lidiar también con los terribles peligros que siempre entrañó el navegar en alta mar con tres embarcaciones que guardaban más parecidos con una canoa que con un buque moderno. Si ese mismo viaje se hiciese hoy, se tardarían -aproximadamente- unas 8 horas. Lo que solo puede entenderse como uno los milagros más destacados que ha producido el genio humano en algún momento de[ la historia de nuestra especie.](https://www.larazon.es/cultura/20220114/o4ufidhsbzhslevge5hjizexmi.html)
 ![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/velocidad%20de%20un%20avion.JPG)  
+
+* **Riesgos o fallas que puede tener un Avión:**
+
+Aunque los aviones son uno de los medios de transporte más seguros del mundo, como cualquier otra forma de transporte, también tienen sus riesgos y peligros. Algunos de los peligros que pueden afectar a los aviones incluyen:
+
+Fallas mecánicas: Los aviones son máquinas complejas que requieren un mantenimiento riguroso y constante. Si alguna de las partes mecánicas falla, como el motor, los sistemas de control de vuelo o los sistemas de navegación, puede poner en peligro la seguridad del vuelo.
+
+Condiciones meteorológicas adversas: Las tormentas, la niebla, la lluvia, el viento fuerte y otras condiciones meteorológicas adversas pueden afectar la capacidad de un avión para volar con seguridad.
+
+Problemas de combustible: Si un avión no tiene suficiente combustible para completar un vuelo, puede quedarse sin energía en el aire y tener que aterrizar en una ubicación no deseada, lo que puede ser peligroso.
+
+Errores humanos: Los errores humanos son la principal causa de accidentes de avión. Los errores pueden ser cometidos por el piloto, el personal de mantenimiento, el personal de tierra o cualquier otra persona involucrada en el proceso de vuelo.
+
+Amenazas externas: Las amenazas externas como los ataques terroristas, los disparos con armas de fuego y los drones no autorizados pueden poner en peligro la seguridad de los aviones.
+
+Es importante tener en cuenta que los aviones modernos están diseñados para ser altamente seguros, y los pilotos y la tripulación están altamente capacitados para manejar situaciones de emergencia. Además, las regulaciones y los estándares de seguridad en la aviación son muy rigurosos. Sin embargo, siempre existe un riesgo potencial en cualquier actividad humana, y la aviación no es una excepción.
