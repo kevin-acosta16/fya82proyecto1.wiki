@@ -51,3 +51,16 @@ En resumen, el sueño del hombre por volar se remonta a tiempos prehistóricos. 
 La tecnología aeronáutica se enfoca en el diseño y fabricación de aeronaves más eficientes. Para lograr esto, se están realizando investigaciones en todo el mundo. Por ejemplo, la iniciativa Clean Sky 2 de la Unión Europea está trabajando en la creación de aeronaves más ecológicas y eficientes. Además, SESAR está desarrollando el control del tráfico aéreo del futuro con vehículos tripulados y no tripulados integrados en el mismo espacio aéreoEn cuanto a las tecnologías utilizadas en Los aviones, el GPS es una herramienta común para posicionar los aviones[[1]](https://www.xataka.com/otros/siguiendo-la-pista-a-un-avion-que-tecnologias-se-usan-y-que-problemas-hay).
 
 Sin embargo, también se están explorando alternativas al radar para mejorar la comunicación durante los vuelos. Una opción es enviar datos de GPS a través de una radio de alta frecuenciaLa tecnología también ha avanzado significativamente en la aviación militar. Los aviones militares modernos cuentan con tecnologías como fuselajes con dispersión de radar para el sigilo, pilotos de drones, motores supersónicos y aviónica conectada en red con activos terrestres, aéreos y espaciales[[2]](https://www.key.aero/es/aviaci%C3%B3n-militar/tecnolog%C3%ADa-a%C3%A9rea-militar)En cuanto al futuro de la aviación comercial, hay varias tecnologías emergentes que podrían cambiar la forma en que volamos. Por ejemplo, se están desarrollando aviones impresos en 3D que podrían ser más ligeros y eficientes[[3]](https://cnnespanol.cnn.com/2016/02/28/5-saltos-tecnologicos-que-cambiaran-la-aviacion-para-siempre/). También se están explorando nuevas formas de entretenimiento multitareas durante los vuelos y aplicaciones adaptables para mejorar la experiencia del pasajero
+
+> ### **.Las últimas tecnologías puestas en los aviones de hoy en día:**
+ 
+ La industria de la aviación ha visto avances tecnológicos significativos en los últimos años. Algunas de las últimas tecnologías incluyen digitalización, robótica, biometría, realidad aumentada e inteligencia artificial.
+[1](https://www.mapfreglobalrisks.com/gerencia-riesgos-seguros/articulos/tecnologia-aeronautica-para-aviones-mas-eficientes/)
+[2](https://tecnohotelnews.com/2019/05/tecnologia-avances-aviones-aeropuertos/)
+[3](https://www.hosteltur.com/comunidad/nota/018720_airhelp-7-avances-tecnologicos-que-cambiaran-la-forma-de-volar.html)
+. Estos avances han llevado a aviones más eficientes y respetuosos con el medio ambiente.
+. En términos de comunicación y ubicación, la mayoría de los aviones todavía dependen de la tecnología de radar.
+[4](https://www.xataka.com/otros/siguiendo-la-pista-a-un-avion-que-tecnologias-se-usan-y-que-problemas-hay)
+. La ciencia de la aerodinámica también ha permitido a los ingenieros diseñar aviones que interfieren menos con el vuelo de la aeronave.
+[5](https://sites.google.com/site/historiadelaaviacion2/desarrollos-en-la-tecnologia-de-la-aviacion)
+.  
