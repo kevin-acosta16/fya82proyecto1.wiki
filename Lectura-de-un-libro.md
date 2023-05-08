@@ -13,7 +13,9 @@ En esta lectura podemos apreciar que la vida de cada persona es importante todas
 
 página:172-175
 
-En esta historia de ay gorda tras de fiestas novios y relaciones sexuales quedo con un bebe a los 18 años nuestra protagonista fue a discutir con el padre del hijo a ver que vanan ser con el niño al final de tantas charla con su novio su  madre y el psicólogo decidido abortar el bebe después de hacer lo se arrepintió asta fue a la iglesia con una psicóloga.        
+En esta historia de ay gorda tras de fiestas novios y relaciones sexuales quedo con un bebe a los 18 años nuestra protagonista fue a discutir con el padre del hijo a ver que vanan ser con el niño al final de tantas charla con su novio su  madre y el psicólogo decidido abortar el bebe después de hacer lo se arrepintió asta fue a la iglesia con una psicóloga. 
+
+pagina:       
    
 **Título del libro:**
 Estudiante: miguel 
