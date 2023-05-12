@@ -14,4 +14,3 @@ El diseño es basado en otros modelos de aviones pero con nuestro toque personal
 
 **.Cartón grueso para la resortera**  
 
-[gastos en el proyecto ](https://docs.google.com/spreadsheets/d/1E3MWHwHcHleYgoo6GL97wkXq8xXjR-sk9ezcoENFsYo/edit#gid=0) 
