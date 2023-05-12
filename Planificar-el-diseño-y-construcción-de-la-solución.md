@@ -12,4 +12,6 @@ El diseño es basado en otros modelos de aviones pero con nuestro toque personal
 
 **.Ligas tanto como: 1. larga y delgada, 2. corta y gruesa**
 
-**.Cartón grueso para la resortera**   
+**.Cartón grueso para la resortera**  
+
+[gastos y materiales en el proyecto ](https://docs.google.com/spreadsheets/d/1E3MWHwHcHleYgoo6GL97wkXq8xXjR-sk9ezcoENFsYo/edit#gid=0) 
