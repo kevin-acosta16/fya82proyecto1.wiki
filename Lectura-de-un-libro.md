@@ -19,7 +19,11 @@ historia: Hay gorda.
 
 paginas:118-189.
 
+* En esta historia podemos apreciar la vida de una joden mujer que estudiada en la universidad de que los jueves empezada a estar en fiestas tomando drogándose con éxtasis , mariguana y se inyectada en si todas las fiestas eran así también tuvo novios que las acompañada a sus fiestas eso era un no parar con decisiones difíciles para su vida a futuro y en un momento de la historia quedo embarazada llegaron las preocupaciones hasta el punto de pensar en abortar él bebe  en esos días pensó y fue al psicólogo la aconsejo le dijo las cosas buenas y las malas ella decidió en no abortarlo pero la decisión llego al rato y al final decidido en abortarlo ya después le llegaron los arrepentimientos asta enderezo su vida ya estada lleno a la iglesia y también con una psicóloga ya después tuvo una nueva relación con compromiso y tener hijos recordando a el que nunca nació.
 
+Opinión o critica:  
+
+> Es esta historia podemos apreciar de que no todo bura para siempre que hay momentos de pasarla bien y momentos de hacer las cosas bien y algunas beses tener un empujón para mejorar o empeorar uno es el que decide qué hacer con su vida no otra persona en fin la historia está bien dramatizada con personajes bien desarrollados desde su comienzo hasta el fin además los lugares de la vida de este personaje es la verdad de la sociedad en un plato de comida crudo y directo.                              
  
 Historia: Contra el viento. 
 
