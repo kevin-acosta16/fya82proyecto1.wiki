@@ -68,3 +68,14 @@ Sin embargo, también se están explorando alternativas al radar para mejorar la
 > ### **La importancia de los aviones:**   
 
 Hoy en día, los aviones son un elemento esencial de la vida moderna, transportando a millones de personas y toneladas de mercancías cada día. La aviación ha cambiado el mundo, conectando culturas, creando oportunidades económicas y acercando a las personas de todo el planeta.
+
+> ### **como será la siguiente generación de aviones:**
+
+La siguiente generación de aviones se enfoca en la reducción de emisiones de gases nocivos para el medio ambiente. La industria aérea está trabajando en aviones eléctricos y vehículos aéreos que consumen menos combustible de origen fósil
+[1](https://www.infobae.com/economia/2022/09/16/los-viajes-del-futuro-los-7-nuevos-aviones-que-generan-el-interes-de-las-aerolineas-en-el-mundo/)
+. Airbus ha anunciado su proyecto ZEROe, que abarca tres aviones: un bimotor de fuselaje estrecho, un bimotor turbohélice y un diseño de ala mixta, un ala voladora radical
+[2](https://www.avionesdeguerra.info/aviones-de-pasajeros-del-futuro/)
+. Además, se espera que los aviones del futuro sean más eficientes y tengan cero emisiones de carbono
+. En cuanto a los aviones militares, se está trabajando en el desarrollo de cazas de séptima generación, que tendrán características como la muy baja firma radar y la capacidad de fusión de datos
+[4](https://israelnoticias.com/militar/conoce-el-caza-de-7a-generacion-que-podria-cambiarlo-todo/)
+. 
