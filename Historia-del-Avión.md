@@ -79,3 +79,5 @@ La siguiente generación de aviones se enfoca en la reducción de emisiones de g
 . En cuanto a los aviones militares, se está trabajando en el desarrollo de cazas de séptima generación, que tendrán características como la muy baja firma radar y la capacidad de fusión de datos
 [4](https://israelnoticias.com/militar/conoce-el-caza-de-7a-generacion-que-podria-cambiarlo-todo/)
 . 
+
+![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/avi.jpg)
