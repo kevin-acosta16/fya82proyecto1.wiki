@@ -77,7 +77,7 @@ La siguiente generación de aviones se enfoca en la reducción de emisiones de g
 [2](https://www.avionesdeguerra.info/aviones-de-pasajeros-del-futuro/)
 . Además, se espera que los aviones del futuro sean más eficientes y tengan cero emisiones de carbono
 . En cuanto a los aviones militares, se está trabajando en el desarrollo de cazas de séptima generación, que tendrán características como la muy baja firma radar y la capacidad de fusión de datos
-[4](https://israelnoticias.com/militar/conoce-el-caza-de-7a-generacion-que-podria-cambiarlo-todo/)
+[3](https://israelnoticias.com/militar/conoce-el-caza-de-7a-generacion-que-podria-cambiarlo-todo/)
 . 
 
 ![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/avi.jpg)
