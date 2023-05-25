@@ -36,8 +36,10 @@ paginas:197-209
 
 
 **Título del libro:**
+Los Abuelos De Cara Blanca
 Estudiante: miguel 
-
+Pagina: 56-76
+*En esta nueva lectura y historia aprendis de manuel mejia vallejos aprendi sobre la cultura de los abuelos en 1936 y entre 1948 en el que el representante hablo sobre la historia de si mismo de todo por lo que paso por todo lo que hiso y por todo lo que le contaron es una nueva epoca que paso instantanea de un tiempo a otro por la cual aprendi lo importante que era la lectura para manuel esa persona es un buen representante de lecturas mundiales por todas las personas de colombia.EL quiso experimentar sobre otras epocas e historias que le contaron sus familiares y e amigos , el quiso seguirninstruciones sobre una historia que le llamo la atencion del dia que su amigo jose le conto.
 
 
 Tilo del libro:
