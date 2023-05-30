@@ -27,13 +27,13 @@ Opinión o critica:
  
 Historia: Contra el viento. 
 
-página:175-196.
+página:194-222
 
-* En esta nueva lectura y nueva historia que se llama contra el viento habla de la nueva era tecnológica digital o el internet se trata que las generaciones antigua no saben ni quieren aprender acerca de este nuevo mundo ya que ellos vivieron sin ello también nos relata como era el internet al principio. 
+* En esta nueva lectura y nueva historia que se llama contra el viento habla de un paso de generaciones y los que nos a costado establecer asta en estos días es nos cuenta la vida de un joven de esta asistiendo a la universidad y nos cuenta la vida de un amigo que se llama juan pablo Montoya que es un joven muy talentosos en la  música pero muy descuidado con lo que hace por ejemplo en unos de los trabajos de la universidad que descuido su parte del trabajo pero siempre salía todo bien y que ya después de graduarse se dedico al mundo de la música el era una persona que no se rinde el viaja todo los día en un avión para los estados unidos con el favor de un amigo que lo ponía en la cabina de carga y el motivo de sus viajes eran encontrar un productor para tener una buena base en su carrera de cantante de **rock** pero lo difícil era encontrar un productor que decidiera poner en riesgo su dinero y reputación en un joven desconocido o mejor dicho salido de la nada al final después de esperar y luchar por lo que quería logro conseguir un productor para comenzar una gran carrera como cantante de rock. 
 
-paginas:197-209 
+Critica:
 
-
+> es una historia que puede motivar a cualquier persona tanto física como mentalmente a la hora de narrar la historia es buena tienen tiene espacios o lugares que puede tener cualquier persona los personajes están bien identificados de como son y lo que quieren ser. La historia ES completa en todos los ánditos la reflexión que tiene es que uno lucha y se esfuerza por lo que quieres y amas no todas las personas tienen esa cualidad de lucha , esperanza , dedicación, muchos dejan sus sueños y amores porque llego algo y se rindieron mi opinión es que nunca dejes tu sueños a pesar lo duro que sea siempre hay que luchar por lo que uno quiere y amas hay que recordar que **Roma no se construyó en un día**.         
 
 **Título del libro: Los Abuelos De Cara Blanca**
 
