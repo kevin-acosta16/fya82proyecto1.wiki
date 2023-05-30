@@ -1,4 +1,6 @@
-**Título del libro: Colombia X**                                                                                                                 
+**Título del libro:**  
+![image](https://github.com/kevin-acosta16/fya82proyecto1/assets/126508771/a79f8abf-a201-48df-92df-75cb1c6327a8)
+                                                                                                               
 Estudiante: Kevin Alejandro Acosta O.
 
 historia: Noches de cebras:
