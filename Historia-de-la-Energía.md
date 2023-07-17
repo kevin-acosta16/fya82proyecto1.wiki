@@ -1,5 +1,7 @@
 La historia de la energía es vasta y abarca miles de años de descubrimientos y avances científicos. Aquí está una visión general de la historia completa de la energía:
 
+![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/energia.jpg)
+
 1. Energía en la antigüedad: Desde los tiempos más antiguos, los humanos han utilizado fuentes de energía como el fuego para cocinar alimentos y calentarse. La energía eólica también se utilizaba para moler granos y navegar barcos.
 
 2. Energía hidráulica: En la antigua Grecia y Roma, se desarrollaron sistemas de acueductos para aprovechar la energía del agua y alimentar molinos y otros mecanismos.
