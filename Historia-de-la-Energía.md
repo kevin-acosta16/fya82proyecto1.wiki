@@ -1,3 +1,5 @@
+# .Historia de la energía: 
+
 La historia de la energía es vasta y abarca miles de años de descubrimientos y avances científicos. Aquí está una visión general de la historia completa de la energía:
 
 ![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/energia.jpg)
@@ -19,3 +21,27 @@ La historia de la energía es vasta y abarca miles de años de descubrimientos y
 8. Energía del futuro: En la actualidad, se continúa investigando y desarrollando nuevas formas de energía, como la energía de fusión, que promete ser una fuente de energía limpia e ilimitada. También se exploran tecnologías de almacenamiento de energía más avanzadas para hacer frente a la intermitencia de las fuentes renovables.
 
 La historia de la energía es un reflejo de la evolución de la sociedad y la tecnología a lo largo de los siglos. A medida que avanzamos hacia un futuro más sostenible, la búsqueda de fuentes de energía limpia y renovable se ha convertido en una prioridad para reducir el impacto ambiental y garantizar un suministro de energía seguro y confiable.
+
+## .Tipos de energía:
+
+Existen varios tipos de energías, cada uno con sus propias características y fuentes de obtención. A continuación, se presentan algunos de los principales tipos de energías:
+
+1. Energía Fósil: Proviene de combustibles fósiles como el petróleo, el carbón y el gas natural. Se obtiene de la combustión de estos recursos y es la principal fuente de energía utilizada en la actualidad para generar electricidad y alimentar vehículos y maquinaria.
+
+2. Energía Nuclear: Se genera a partir de la fisión nuclear, que libera una gran cantidad de energía al dividir núcleos atómicos. Esta energía se utiliza para generar electricidad en reactores nucleares.
+
+3. Energía Hidroeléctrica: Se obtiene de la energía cinética del agua en movimiento, generalmente a través de la construcción de presas. El agua en movimiento se utiliza para girar turbinas que generan electricidad.
+
+4. Energía Eólica: Se aprovecha el viento para hacer girar las aspas de los aerogeneradores, lo que genera electricidad. Es una fuente de energía renovable y sostenible.
+
+5. Energía Solar: Se utiliza la radiación solar para generar electricidad a través de paneles solares fotovoltaicos o para calentar agua mediante paneles solares térmicos.
+
+6. Energía Geotérmica: Se obtiene del calor natural del interior de la Tierra. Se utiliza para generar electricidad a través de plantas geotérmicas o para sistemas de calefacción y enfriamiento en edificaciones.
+
+7. Energía de Biomasa: Se obtiene de la materia orgánica, como residuos agrícolas, madera y desechos orgánicos. Puede utilizarse para generar electricidad o calor.
+
+8. Energía Mareomotriz: Aprovecha las mareas y las corrientes del mar para generar electricidad mediante el uso de turbinas.
+
+9. Energía de Hidrógeno: Se obtiene a partir de la reacción química entre el hidrógeno y el oxígeno en una pila de combustible. Es una fuente de energía limpia que solo produce agua como subproducto.
+
+Estos son algunos de los principales tipos de energías utilizados en la actualidad, con diferentes ventajas y desafíos asociados a cada uno de ellos. La transición hacia fuentes de energía más limpias y sostenibles es un objetivo importante para enfrentar los desafíos del cambio climático y garantizar un futuro energético sostenible.
