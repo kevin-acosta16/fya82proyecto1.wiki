@@ -24,6 +24,8 @@ La historia de la energía es un reflejo de la evolución de la sociedad y la te
 
 ## .Tipos de energía:
 
+
+
 Existen varios tipos de energías, cada uno con sus propias características y fuentes de obtención. A continuación, se presentan algunos de los principales tipos de energías:
 
 1. Energía Fósil: Proviene de combustibles fósiles como el petróleo, el carbón y el gas natural. Se obtiene de la combustión de estos recursos y es la principal fuente de energía utilizada en la actualidad para generar electricidad y alimentar vehículos y maquinaria.
