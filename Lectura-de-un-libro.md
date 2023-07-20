@@ -7,6 +7,10 @@ historia: Noches de cebras:
 
 paginas:16-86
 
+* En noches de cebras son unas especies de acontecimientos de la vida de un joven de cándidos de personalidad, mentalidad, y su forma de ver el mundo lo que nos pasa a la gran mayoría porque cada des hay cosas nuevas que nos hacen cambiar para adaptarnos y no ser una persona que se aferra a sus fantasías esto es lo que le pasa al protagonista y todo lo que conoce.     
+
+> mi opinión de esta series de acontecimientos del protagonista es que nos identifica a todos de alguna manera de que no hay que aferrase a las mismas ideas si no algunas beses hay que pensar en otros tipos de ideas a futuro. 
+
 historia: el océano de estrellas caídas.  
 
 paginas:90-114.
@@ -36,6 +40,10 @@ página:194-222
 Critica:
 
 > es una historia que puede motivar a cualquier persona tanto física como mentalmente a la hora de narrar la historia es buena tienen tiene espacios o lugares que puede tener cualquier persona los personajes están bien identificados de como son y lo que quieren ser. La historia ES completa en todos los ánditos la reflexión que tiene es que uno lucha y se esfuerza por lo que quieres y amas no todas las personas tienen esa cualidad de lucha , esperanza , dedicación, muchos dejan sus sueños y amores porque llego algo y se rindieron mi opinión es que nunca dejes tu sueños a pesar lo duro que sea siempre hay que luchar por lo que uno quiere y amas hay que recordar que **Roma no se construyó en un día**.         
+
+**Nuevo libro: Summer Wine**
+
+
 
 **Título del libro: Los Abuelos De Cara Blanca**
 
