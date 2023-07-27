@@ -1,6 +1,6 @@
-Elaboración de informe del proyecto avión 0001
+* `Elaboración de informe del proyecto avión 0001:`
 
-* **Informe 1:**
+* **Informe 1:** 
 
 * En la primera construcción del avión tuvo algunas fallas:
 
