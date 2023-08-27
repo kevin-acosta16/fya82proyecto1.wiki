@@ -41,8 +41,6 @@ Critica:
 
 > es una historia que puede motivar a cualquier persona tanto física como mentalmente a la hora de narrar la historia es buena tienen tiene espacios o lugares que puede tener cualquier persona los personajes están bien identificados de como son y lo que quieren ser. La historia ES completa en todos los ánditos la reflexión que tiene es que uno lucha y se esfuerza por lo que quieres y amas no todas las personas tienen esa cualidad de lucha , esperanza , dedicación, muchos dejan sus sueños y amores porque llego algo y se rindieron mi opinión es que nunca dejes tu sueños a pesar lo duro que sea siempre hay que luchar por lo que uno quiere y amas hay que recordar que **Roma no se construyó en un día**.         
 
-**Nuevo libro: Summer Wine**
-
 
 
 **Título del libro: Los Abuelos De Cara Blanca**
