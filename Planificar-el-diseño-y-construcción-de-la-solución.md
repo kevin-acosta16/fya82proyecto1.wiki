@@ -16,11 +16,9 @@ Diseño 3D:
 
 ![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/avion%203D.jpg)
 
-* # **Materiales que vamos a utilizar para el proyecto:**
+* # **Material que vamos a utilizar para el proyecto:**
+* **.Cartón de Tetrapak para la estructura del avión**  
 
-**.Cartón de Tetrapak para la estructura del avión**  
+* Peso total del avión: 84 gramos. 
 
-**.Ligas tanto como: 1. larga y delgada, 2. corta y gruesa**
-
-**.Cartón grueso para la resortera**  
 
