@@ -6,6 +6,7 @@ El Tetrapak es un tipo de envase de cartón laminado que revolucionó la industr
 
 2. **Introducción del Tetrapak:** En 1952, Tetra Pak introdujo su primer producto comercial, el envase Tetra Classic. Utilizaba capas de cartón y polietileno para crear un envase ligero, hermético y estable. Este diseño ayudó a evitar que los alimentos entraran en contacto con el aire y la luz, preservando su calidad.
 
+![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/tetrapak.png)
 
 3. **Expansión y Diversificación:** En las décadas de 1960 y 1970, Tetra Pak continuó expandiendo su presencia en la industria de alimentos y bebidas. Introdujeron envases de diferentes tamaños y formas, incluyendo los icónicos envases Tetra Brik en forma de prisma. Estos envases se volvieron populares para productos como leche, jugos y sopas.
 
