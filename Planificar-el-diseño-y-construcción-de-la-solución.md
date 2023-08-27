@@ -8,7 +8,9 @@ El diseño es basado en otros modelos de aviones pero con nuestro toque personal
  
 ## **.Diseño final del avión:**
 
+Diseño 2D:
 
+![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/avion%202D.jpg)
 
 * # **Materiales que vamos a utilizar para el proyecto:**
 
