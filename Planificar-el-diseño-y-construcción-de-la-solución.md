@@ -12,6 +12,10 @@ Diseño 2D:
 
 ![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/avion%202D.jpg)
 
+Diseño 3D:
+
+![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/avion%203D.jpg)
+
 * # **Materiales que vamos a utilizar para el proyecto:**
 
 **.Cartón de Tetrapak para la estructura del avión**  
