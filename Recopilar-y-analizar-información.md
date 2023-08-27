@@ -1,6 +1,6 @@
 *  **`Del fracaso nacen las nuevas innovaciones en la tecnología`** 
 
-* **Recopilación de la información**  👍 
+* **Recopilación de la información**  💯  
 
 .toda la información que hemos analizado es que en cualquier proyecto siempre hay complicaciones no importa que tan fácil sea solo hay que analizar la información entenderla y tratar de mejorar el proyecta en cada construcción.
 
