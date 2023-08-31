@@ -3,9 +3,9 @@
  # **Proyecto pedagógico de aula**
 ![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/20230828_132022.jpg )
 
-* ` Nuestro proyecto seria crear o elaborar un avión impulsado por ligas que pueda viajar tanto como largas y cortas distancia y que sea un objeto para pasar el tiempo y también como  entretenimiento.` 
+* ` Nuestro proyecto seria crear o elaborar un avión impulsado por energía muscular y que sea un objeto para entretenimiento. ` 
    
-## **Avión impulsado por ligas**
+## **Avión impulsado por energía muscular**
 
 **Por:**
 
