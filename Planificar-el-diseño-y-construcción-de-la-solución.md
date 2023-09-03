@@ -16,6 +16,11 @@ Diseño 3D:
 
 ![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/avion%203D.jpg)
 
+Distintos ángulos de visualizar un avión:
+
+![image](https://github.com/kevin-acosta16/fya82proyecto1/assets/126508771/947485ee-bef3-4d17-90a6-e42cc8b48354)
+ 
+
 * # **Material que vamos a utilizar para el proyecto:**
 * **.Cartón de Tetrapak para la estructura del avión**  
 
