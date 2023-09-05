@@ -1,9 +1,9 @@
-* Elaboración de informe del proyecto avión 0001
+* **`Elaboración de informe del proyecto avión 0001`**
 
 <a href="https://github.com/kevin-acosta16/fya82proyecto1/blob/main/Estructura%20de%20un%20avi%C3%B3n.pdf">
-Estructura de un avión pdf</a> información investigada por nosotros  
+Estructura de un avión pdf.</a> Información investigada por nosotros. 
 
-* **Informe 1:** 
+* **`Informe 1:`**
 
 * En la primera construcción del avión tuvo algunas fallas:
 
@@ -13,7 +13,7 @@ Estructura de un avión pdf</a> información investigada por nosotros
 
 * **Modelo:** estamos considerando hacer algunos cambios al modelo para  hacerlo mas aerodinámico y tenga una buena estructura  
 
-* **Informe 2:** ultimo informe ya que es el producto final. 
+* **`Informe 2:`** ultimo informe ya que es el producto final. 
 
 * En la segunda construcción del avión tiene solo una falla:
 
