@@ -24,6 +24,4 @@ Distintos ángulos de visualizar un avión:
 * # **Material que vamos a utilizar para el proyecto:**
 * **.Cartón de Tetrapak para la estructura del avión**  
 
-* Peso total del avión: 84 gramos. 
-
 
