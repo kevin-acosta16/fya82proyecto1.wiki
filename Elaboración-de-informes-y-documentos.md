@@ -1,4 +1,7 @@
-* `Elaboración de informe del proyecto avión 0001:`
+* `Elaboración de informe del proyecto avión 0001
+
+<a href="">
+documento de toda la estructura que tiene un avión</a> 
 
 * **Informe 1:** 
 
