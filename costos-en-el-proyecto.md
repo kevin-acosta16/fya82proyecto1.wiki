@@ -5,3 +5,4 @@ Costos del proyecto</a>
 
 ## **Características del Avión:**
 
+![](https://github.com/kevin-acosta16/fya82proyecto1/blob/main/Karman_trefftz.gif)
