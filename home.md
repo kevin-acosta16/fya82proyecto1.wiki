@@ -10,15 +10,10 @@
 **Por:**
 
 * Kevin Acosta.**Coordinador** 
-
 * Miguel Arbelaez.**Instrumentista**
-
 * Leonardo Gutierrez.**Investigador**
 
 * **Profesor:** Juan Perez Perez 
-
 * **IE Fe y Alegría Aures**
-
 * **Materia:** Tecnología e Informática
-
 * **Grado:** 8-2
