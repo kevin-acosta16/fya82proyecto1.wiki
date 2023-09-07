@@ -23,5 +23,6 @@ Distintos ángulos de visualizar un avión:
 
 * # **Material que vamos a utilizar para el proyecto:**
 * **.Cartón de Tetrapak para la estructura del avión**  
-
-
+* **.Un lápiz para las alas para que tengan mas resistencia estructural**
+* **.Cinta plástica transparente para unir las partes del avión**
+* **.Y pequeñas partes de metal para dar la estabilidad entre el frente de ataque del avión y la cola del avión**  
